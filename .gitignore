@@ -1,0 +1,9 @@
+.env
+.env.backup
+.codegpt
+composer.lock
+venv/
+__pycache__/
+*.py[cod]
+*.pkl
+uploads/
